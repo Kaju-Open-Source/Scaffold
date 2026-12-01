@@ -1,0 +1,32 @@
+# Secrets and local configuration — never commit real credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs, temporary files, and build output
+*.log
+logs/
+tmp/
+temp/
+dist/
+build/
+coverage/
+
+# Dependencies (uncomment the entry used by your project)
+# node_modules/
+# vendor/
+# .venv/
+# venv/
+
+# Add language- or tool-specific rules after choosing the project stack.
+
